@@ -1,23 +1,23 @@
-pipeline{
-agentany
-stages{
-stage("Build and test")
-{
-steps{
-echo 'build and test successfully!!'
-}
-}
-stage("generate Artifact")
-steps{
-echo 'hello'
-}
-}
-}
-post
-{
-success
-{
-echo 'pipeline completed succefully!!'
-}
-}
+pipeline {
+    agent any
+
+    stages {
+        stage('Build and test') {
+            steps {
+                echo 'build and test successfully!!'
+            }
+        }
+
+        stage('Generate Artifact') {
+            steps {
+                echo 'hello'
+            }
+        }
+    }
+
+    post {
+        success {
+            echo 'pipeline completed successfully!!'
+        }
+    }
 }
